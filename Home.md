@@ -1,1 +1,1 @@
-Welcome to the twitch-emoticons wiki!
+See the documentation [here](not-a-link).
