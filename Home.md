@@ -1,1 +1,1 @@
-See the documentation [here](not-a-link).
+See the documentation [here](https://1computer1.github.io/twitch-emoticons/).
